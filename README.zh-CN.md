@@ -95,7 +95,9 @@ native MuJoCo 物理和随包 ONNX 网络在 CPU 上运行，native viewer 与�
 
 ### 1. 安装 Robonix
 
-先安装 Robonix，并确保本机可以访问其源码目录。
+从支持由 `rbnx codegen` 管理 Python 工具链的 Robonix 源码安装，例如当前的
+`dev` 分支。用 `rbnx setup /path/to/robonix` 注册该源码目录，并将同一路径
+用于下文的 `ROBONIX_SOURCE_PATH`。
 
 ### 2. 获取并配置本体包
 

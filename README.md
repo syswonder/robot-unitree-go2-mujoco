@@ -101,7 +101,9 @@ still requires working camera rendering.
 
 ### 1. Install Robonix
 
-Install Robonix and make its source tree available locally.
+Install Robonix from a checkout whose `rbnx codegen` manages its Python
+toolchain, such as the current `dev` branch. Register that checkout with
+`rbnx setup /path/to/robonix` and use the same path for `ROBONIX_SOURCE_PATH`.
 
 ### 2. Configure this body package
 
